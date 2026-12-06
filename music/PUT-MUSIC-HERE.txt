@@ -1,0 +1,1 @@
+Put your song here (e.g. birthday-song.mp3) and type its name in config.js → music

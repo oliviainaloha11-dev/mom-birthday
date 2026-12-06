@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf6ee">
+<title>Happy Birthday, 엄마 ♡</title>
+<meta property="og:title" content="Happy Birthday, 엄마 ♡">
+<meta property="og:description" content="사랑하는 우리 엄마 ♡ — 소리 켜고 열어봐!">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Gowun+Dodum&family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- 1. WELCOME -->
+  <section id="welcome" class="scene active">
+    <div id="heartFrame" class="heart-frame"></div>
+    <div class="welcome-card">
+      <p id="dateLine" class="date"></p>
+      <h1 id="welcomeTitle" class="title"></h1>
+      <p id="welcomeSubtitle" class="subtitle"></p>
+      <button id="startBtn" class="btn"></button>
+    </div>
+  </section>
+
+  <!-- 2. PHOTO MONTAGE -->
+  <section id="montage" class="scene">
+    <div id="montageStage" class="montage-stage"></div>
+    <div class="vignette"></div>
+  </section>
+
+  <!-- 3. BUNNY WALK -->
+  <section id="walk" class="scene">
+    <div class="layer clouds-layer"></div>
+    <div class="layer hills-layer"></div>
+    <div class="layer ground-layer"></div>
+    <div id="trail" class="trail"></div>
+    <div id="bunny" class="bunny"></div>
+  </section>
+
+  <!-- 4. CAKE -->
+  <section id="cake" class="scene">
+    <div id="goldDots" class="gold-dots"></div>
+    <div class="cake-wrap">
+      <h2 id="cakeTitle" class="cake-title"></h2>
+      <div id="cakeHolder" class="cake-holder"></div>
+      <div class="cake-actions">
+        <button id="wishBtn" class="btn gold"></button>
+        <p id="cakeMsg" class="cake-msg"></p>
+      </div>
+    </div>
+    <div id="cakeBunny" class="bunny cake-bunny"></div>
+  </section>
+
+  <!-- 5 + 6. DREAMY WORLD + MESSAGE -->
+  <section id="world" class="scene">
+    <div class="world-sky"></div>
+    <div id="stars" class="stars"></div>
+    <div class="moon"></div>
+    <div id="clouds" class="w-clouds"></div>
+    <div id="lights" class="lights"></div>
+    <svg class="world-hills" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 140 C180 60 360 80 500 130 C640 180 820 90 1000 120 V300 H0Z" fill="#e8daf6"/>
+      <path d="M0 200 C200 130 420 150 560 190 C700 225 860 160 1000 175 V300 H0Z" fill="#d3efdf"/>
+      <path d="M0 250 C240 205 480 225 620 245 C760 262 880 230 1000 238 V300 H0Z" fill="#fde4eb"/>
+    </svg>
+    <div id="flowers" class="flowers"></div>
+    <div id="mom" class="mom"><div id="momBob" class="mom-bob"></div></div>
+    <div id="message" class="message"></div>
+    <button id="replayBtn" class="replay">↺ 처음부터 다시 보기</button>
+  </section>
+</div>
+
+<div id="magic" aria-hidden="true"><div class="swirl"></div><div class="glow"></div></div>
+<button id="muteBtn" class="mute" aria-label="Music on/off">♪</button>
+<audio id="music" preload="auto"></audio>
+
+<!-- Your settings live in config.js -->
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
