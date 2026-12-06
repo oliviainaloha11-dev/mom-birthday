@@ -31,10 +31,13 @@ Everything you'd change lives in `config.js`: welcome text, the photo list and c
 
 ## Viewing it
 
+Live: https://oliviainaloha11-dev.github.io/mom-birthday/
+
+
 Open `index.html` in a browser. No install or server is needed; fonts load from the internet.
 
 To jump straight to a scene while testing, add one of these to the end of the address: `#walk`, `#cake` or `#world`.
 
 ## Privacy
 
-This folder holds real family photos and personal messages. It has no GitHub repo of its own. Before putting it anywhere public, check with Olivia. Full-size originals of the photos are kept separately in `../mom-birthday-originals/`.
+This folder holds real family photos and personal messages. At Olivia's request it was published on 2026-12-06 at https://oliviainaloha11-dev.github.io/mom-birthday/ (public repo oliviainaloha11-dev/mom-birthday, separate from Chillnook Studio). Anyone with the link can see it. Full-size originals of the photos are kept separately in `../mom-birthday-originals/`.
